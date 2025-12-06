@@ -309,6 +309,13 @@ body {
   /* white-space:nowrap; */
 }
 
+/* NEW: SVG icon sizing (replaces the old font icon visually) */
+.stat-chip .stat-icon {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+}
+
 .stat-chip i {
   font-size: 18px;
   color: var(--choco);
@@ -319,6 +326,7 @@ body {
   font-weight: 700;
   margin-right: 6px;
 }
+
 
 /*  ===============  TYPES OF ROOT CANAL TREATMENTS  ===============  */
 .types {

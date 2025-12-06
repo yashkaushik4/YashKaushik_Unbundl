@@ -85,5 +85,3 @@
   setCopy(mq);                         
   mq.addEventListener('change', setCopy); 
 })();
-
-
